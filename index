@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hoja de Vida – Milena Alexandra Tayán Tabango</title>
+  <!-- Tipografía e iconos -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <style>
+    :root{
+      --header:#0d0f12;
+      --sidebar:#2c3136;
+      --turquoise:#1cc7d0;
+      --turquoise-dark:#13aab2;
+      --surface:#f3f4f6;
+      --card:#ffffff;
+      --text:#111827;
+      --muted:#6b7280;
+      --border:#e5e7eb;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0; font-family:Roboto,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,'Helvetica Neue',Arial; color:var(--text); background:var(--surface)}
+
+    header.site{background:var(--header); color:#fff; padding:14px 20px; display:flex; align-items:center; gap:14px}
+    .brand{font-weight:700; letter-spacing:.3px}
+    .brand .accent{color:var(--turquoise)}
+
+    .page{max-width:1400px; margin:0 auto; display:grid; grid-template-columns:360px 1fr; gap:0}
+    @media (max-width: 1024px){ .page{grid-template-columns:1fr}}
+
+    aside.sidebar{background:var(--sidebar); color:#e5e7eb; min-height:100vh; padding:24px 18px}
+    .avatar{display:flex; flex-direction:column; align-items:center; gap:12px; margin-bottom:16px}
+    .avatar img{width:190px; height:190px; border-radius:999px; object-fit:cover; border:6px solid var(--turquoise); background:#fff}
+    .name{font-weight:700; font-size:20px; letter-spacing:.5px; text-transform:uppercase; text-align:center}
+
+    .side-bar{background:var(--turquoise); color:#fff; border-radius:6px; padding:10px 14px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; margin:18px 0 10px}
+
+    .contact-list{display:grid; gap:10px}
+    .contact-item{display:flex; gap:10px; align-items:center; font-size:15px}
+    .contact-item a{color:#e5e7eb; text-decoration:none}
+    .contact-item a:hover{color:#fff}
+
+    .links{display:grid; gap:8px}
+    .links a{display:flex; align-items:center; gap:10px; color:#e5e7eb; text-decoration:none; padding:8px 0; border-bottom:1px dashed rgba(255,255,255,.15)}
+    .links a i{width:16px; text-align:center}
+    .links a:hover{color:#fff}
+
+    main{padding:24px}
+    .section-header{background:#000; color:#fff; padding:12px 16px; border-radius:6px; text-align:center; font-weight:700; letter-spacing:.05em; margin-bottom:12px}
+
+    .bio{background:#fafafa; border:1px solid var(--border); border-radius:6px; padding:16px}
+    .bio p{line-height:1.6}
+    blockquote{margin:12px 0 0; padding-left:14px; border-left:4px solid var(--turquoise); font-style:italic; color:#0f172a}
+
+    .box{background:var(--card); border:1px solid var(--border); border-radius:6px; padding:16px}
+    ol.intereses{margin:8px 0 0 22px}
+    ol.intereses li{margin:6px 0}
+
+    .portfolio-title{background:#e5e7eb; color:#111; text-align:center; font-weight:700; font-size:28px; padding:18px; border-radius:6px; margin:28px 0 16px}
+
+    .tabs{display:grid; grid-template-columns:repeat(4,1fr); gap:8px; margin-bottom:12px}
+    .tab-btn{border:1px solid var(--border); background:#dedfe3; padding:12px 14px; border-radius:4px; cursor:pointer; font-weight:600; text-transform:uppercase; font-size:12px}
+    .tab-btn.active{background:var(--turquoise); color:#fff; border-color:var(--turquoise-dark)}
+    .tab-content{display:none}
+    .tab-content.active{display:block}
+
+    details.year{border:1px solid var(--border); border-radius:6px; background:#fff; margin:10px 0}
+    details.year summary{cursor:pointer; list-style:none; padding:12px 14px; font-weight:600; display:flex; align-items:center; gap:10px}
+    details.year summary::-webkit-details-marker{display:none}
+
+    .cards{display:grid; grid-template-columns:repeat(12,1fr); gap:14px; padding:0 14px 14px}
+    .card-item{grid-column:span 6; border:1px solid var(--border); border-radius:6px; padding:14px; background:#fff}
+    .card-item h4{margin:0 0 6px; font-size:16px}
+    .badge{display:inline-block; font-size:12px; padding:4px 8px; border-radius:999px; background:rgba(28,199,208,.12); border:1px solid rgba(28,199,208,.4)}
+    @media (max-width:980px){ .cards{grid-template-columns:repeat(6,1fr)} .card-item{grid-column:span 6}}
+    footer{padding:16px; text-align:center; color:var(--muted)}
+  </style>
+</head>
+<body>
+  <header class="site">
+    <div class="brand"><span class="accent">MILENA</span> TAYÁN · Portafolio Profesional</div>
+  </header>
+
+  <div class="page">
+    <!-- LADO IZQUIERDO -->
+    <aside class="sidebar">
+      <div class="avatar">
+        <img src="https://via.placeholder.com/300x300.png?text=Milena+Tayán" alt="Foto de perfil de Milena Tayán" />
+        <div class="name">Milena Alexandra Tayán Tabango</div>
+      </div>
+
+      <div class="side-bar">Datos de contacto</div>
+      <div class="contact-list">
+        <div class="contact-item"><i class="fa-solid fa-envelope"></i> <a href="mailto:milena.tayan@upec.edu.ec">milena.tayan@upec.edu.ec</a></div>
+        <div class="contact-item"><i class="fa-solid fa-phone"></i> <a href="tel:+593983418682">(+593) 098 341 8682</a></div>
+        <div class="contact-item"><i class="fa-solid fa-location-dot"></i> Tulcán, Ecuador</div>
+      </div>
+
+      <div class="side-bar">Links externos</div>
+      <div class="links">
+        <a href="#" target="_blank"><i class="fa-solid fa-file-pdf"></i> Hoja de vida (PDF)</a>
+        <a href="#" target="_blank"><i class="fa-solid fa-id-badge"></i> CvLac</a>
+        <a href="#" target="_blank"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+        <a href="#" target="_blank"><i class="fa-brands fa-google"></i> Google Académico</a>
+        <a href="#" target="_blank"><i class="fa-brands fa-orcid"></i> ORCID</a>
+        <a href="#" target="_blank"><i class="fa-brands fa-researchgate"></i> ResearchGate</a>
+      </div>
+    </aside>
+
+    <!-- CUERPO PRINCIPAL -->
+    <main>
+      <div class="section-header">BIOGRAFÍA</div>
+      <section class="bio">
+        <p><strong>Milena Alexandra Tayán Tabango</strong>. Ingeniera en Logística y Transporte por la Universidad Politécnica Estatal del Carchi (UPEC). Experiencia en gestión de inventarios, atención al cliente, administración logística y análisis de procesos en sectores productivos y comerciales.</p>
+        <p><strong>Trayectoria:</strong> Gestión de inventarios y atención al cliente en Papelería Carchi (2023–2024), apoyo en proyectos de vinculación universitaria relacionados con el transporte comercial y simulación logística, y participación en congresos académicos sobre optimización y transporte sostenible.</p>
+        <p class="muted">Roles actuales: analista logística, planificación de rutas, control de inventarios y mejora continua.</p>
+        <blockquote>“El aprendizaje constante y la innovación son el camino hacia una logística más eficiente y sostenible.”</blockquote>
+      </section>
+
+      <section class="box" style="margin-top:16px">
+        <h2>Formación académica</h2>
+        <ul style="margin:8px 0 0 18px">
+          <li><strong>Universidad Politécnica Estatal del Carchi</strong> — Ingeniería en Logística y Transporte (2025)</li>
+          <li><strong>SEECAINT</strong> — Auxiliar de Enfermería (2024, 240 h)</li>
+          <li><strong>UPEC</strong> — Curso: Introducción a la Realidad Virtual y Simulación (2022, 40 h)</li>
+        </ul>
+      </section>
+
+      <section class="box">
+        <h2>Experiencia profesional</h2>
+        <ul style="margin:8px 0 0 18px">
+          <li><strong>Papelería Carchi</strong> — Gestión de inventarios, atención al cliente, control de caja (2023–2024)</li>
+          <li><strong>CREDIMAX</strong> — Asistente de ventas y control administrativo (2020)</li>
+          <li><strong>Liga Cantonal Pimampiro</strong> — Coordinación de pagos y apoyo administrativo (2021)</li>
+        </ul>
+      </section>
+
+      <section class="box">
+        <h2>Habilidades técnicas</h2>
+        <ul style="margin:8px 0 0 18px; columns:2">
+          <li>Excel, Power BI</li>
+          <li>FlexSim (simulación de procesos)</li>
+          <li>AutoCAD, SketchUp</li>
+          <li>ArcGIS / ArcMap</li>
+          <li>Unreal Engine (recorridos virtuales)</li>
+          <li>Control de inventarios</li>
+          <li>Atención al cliente</li>
+          <li>Optimización de procesos logísticos</li>
+        </ul>
+      </section>
+
+      <section class="box">
+        <h2>Distinciones y becas</h2>
+        <ul style="margin:8px 0 0 18px">
+          <li>Beca socioeconómica — UPEC (2024)</li>
+          <li>Beca mérito académico — UPEC (2025)</li>
+          <li>Participación en Olimpiadas del Saber — UPEC</li>
+        </ul>
+      </section>
+
+      <div class="portfolio-title">PORTAFOLIO DE PROYECTOS</div>
+      <section class="box">
+        <div class="tabs">
+          <button class="tab-btn active" data-tab="consultoria">PROYECTOS CONSULTORÍA</button>
+          <button class="tab-btn" data-tab="investigacion">PROYECTOS INVESTIGACIÓN</button>
+          <button class="tab-btn" data-tab="cursos">CURSOS</button>
+          <button class="tab-btn" data-tab="colaboraciones">COLABORACIONES</button>
+        </div>
+
+        <!-- CONSULTORÍA -->
+        <div id="tab-consultoria" class="tab-content active">
+          <details class="year"><summary><i class="fa-solid fa-calendar"></i> 2025</summary>
+            <div class="cards">
+              <article class="card-item">
+                <h4>Diseño de recorrido virtual UPEC</h4>
+                <p class="muted">Proyecto de captura 360° y modelado virtual de campus universitario.</p>
+                <span class="badge">Simulación</span>
+              </article>
+            </div>
+          </details>
+          <details class="year"><summary><i class="fa-solid fa-calendar"></i> 2024</summary>
+            <div class="cards">
+              <article class="card-item">
+                <h4>Diseño de rutas para transporte comercial escolar</h4>
+                <p class="muted">Proyecto de vinculación (114 h). Optimización de rutas en Tulcán.</p>
+                <span class="badge">Transporte</span>
+              </article>
+            </div>
+          </details>
+        </div>
+
+        <!-- INVESTIGACIÓN -->
+        <div id="tab-investigacion" class="tab-content">
+          <details class="year"><summary><i class="fa-solid fa-calendar"></i> 2025</summary>
+            <div class="cards">
+              <article class="card-item">
+                <h4>Cadena logística del mango ecuatoriano</h4>
+                <p class="muted">Ponencia en 7° Congreso Internacional de Ingenierías (UPEC).</p>
+                <span class="badge">Investigación</span>
+              </article>
+            </div>
+          </details>
+        </div>
+
+        <!-- CURSOS -->
+        <div id="tab-cursos" class="tab-content">
+          <details class="year"><summary><i class="fa-solid fa-calendar"></i> 2024</summary>
+            <div class="cards">
+              <article class="card-item">
+                <h4>Universidad segura — Libre de violencia</h4>
+                <p class="muted">Capacitación institucional UPEC (2024).</p>
+                <span class="badge">Formación</span>
+              </article>
+            </div>
+          </details>
+          <details class="year"><summary><i class="fa-solid fa-calendar"></i> 2022</summary>
+            <div class="cards">
+              <article class="card-item">
+                <h4>Introducción a la Realidad Virtual y Simulación</h4>
+                <p class="muted">Curso UPEC (40 h).</p>
+                <span class="badge">Innovación</span>
+              </article>
+            </div>
+          </details>
+        </div>
+
+        <!-- COLABORACIONES -->
+        <div id="tab-colaboraciones" class="tab-content">
+          <details class="year"><summary><i class="fa-solid fa-calendar"></i> 2024</summary>
+            <div class="cards">
+              <article class="card-item">
+                <h4>Proyecto de vinculación social — Transporte local</h4>
+                <p class="muted">Diseño de rutas y mejoras de movilidad urbana en Tulcán.</p>
+                <span class="badge">Movilidad</span>
+              </article>
+            </div>
+          </details>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer>
+    <p>© <span id="y"></span> Portafolio profesional — Milena Tayán Tabango</p>
+  </footer>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+    const buttons = document.querySelectorAll('.tab-btn');
+    const contents = {
+      consultoria: document.getElementById('tab-consultoria'),
+      investigacion: document.getElementById('tab-investigacion'),
+      cursos: document.getElementById('tab-cursos'),
+      colaboraciones: document.getElementById('tab-colaboraciones')
+    };
+    buttons.forEach(btn=>{
+      btn.addEventListener('click', ()=>{
+        buttons.forEach(b=>b.classList.remove('active'));
+        btn.classList.add('active');
+        Object.values(contents).forEach(el=>el.classList.remove('active'));
+        contents[btn.dataset.tab].classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>
